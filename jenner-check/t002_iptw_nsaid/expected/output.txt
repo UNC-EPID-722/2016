@@ -1,0 +1,397 @@
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : male
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.6000000
+                                             1           15      0.4000000
+                                             -----------------------------
+
+                                             Analysis Variable : arthrtis
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.4400000
+                                             1           15      0.4666667
+                                             -----------------------------
+
+                                             Analysis Variable : contsteroids
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0400000
+                                             1           15      0.2000000
+                                             -----------------------------
+
+                                             Analysis Variable : contanticoag
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.1600000
+                                             1           15      0.1333333
+                                             -----------------------------
+
+                                             Analysis Variable : contaspirin
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0800000
+                                             1           15      0.2666667
+                                             -----------------------------
+
+                                             Analysis Variable : tobacco_imp
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.2000000
+                                             1           15      0.4000000
+                                             -----------------------------
+
+                                             Analysis Variable : raceblkoth
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.2800000
+                                             1           15      0.0000000
+                                             -----------------------------
+
+                                                Analysis Variable : age
+
+                                                          N
+                                             newcox2    Obs            Mean
+                                             ------------------------------
+                                             0           25      65.4000000
+                                             1           15      62.6000000
+                                             ------------------------------
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.NS         
+Response Variable          newcox2         
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+   Probability modeled is newcox2='1'   
+
+Ordered Value  newcox2   Total Frequency
+-------------  --------  ---------------
+            1  0                      25
+            2  1                      15
+
+       Class Level Information        
+
+                     Design Variables
+Class     Value                       
+--------  --------  --------  --------
+newcox2   0                1          
+          1               -1          
+year      2001             1         0
+          2002             0         1
+          2003            -1        -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          55.603
+-2 Log L     37.603
+SC           70.803
+
+                  Analysis of Maximum Likelihood Estimates                   
+
+Parameter           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  --------------  ---------------  ----------
+Intercept            1    0.2033          2.0044           0.0103      0.9192
+male                 1   -0.9501          0.7948           1.4288      0.2320
+arthrtis             1   -0.0128          0.7954           0.0003      0.9871
+contsteroids         1    2.4899          1.5644           2.5331      0.1115
+contanticoag         1    0.1497          1.1930           0.0157      0.9002
+contaspirin          1    1.2137          1.0198           1.4165      0.2340
+tobacco_imp          1    0.5128          0.8524           0.3619      0.5475
+raceblkoth           1   -2.3551          1.5977           2.1729      0.1405
+age                  1   -0.0080          0.0291           0.0755      0.7835
+
+                  Odds Ratio Estimates                  
+
+                              95% Wald Confidence Limits
+Effect        Point Estimate                            
+------------  --------------  ------------  ------------
+male                   0.387         0.081         1.836
+arthrtis               0.987         0.208         4.693
+contsteroids          12.060         0.562       258.822
+contanticoag           1.161         0.112        12.037
+contaspirin            3.366         0.456        24.840
+tobacco_imp            1.670         0.314         8.876
+raceblkoth             0.095         0.004         2.173
+age                    0.992         0.937         1.050
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      84.5  Somers' D     0.693
+Percent Discordant      15.2  Gamma         0.695
+Percent Tied             0.3  Tau-a         0.333
+Pairs                    375  c             0.847
+
+
+                    The KDE Procedure
+
+          Kernel Density Estimate for untreated_ps
+
+          Bandwidth: 0.069919
+          Number of Observations: 25
+
+
+                    The KDE Procedure
+
+          Kernel Density Estimate for treated_ps
+
+          Bandwidth: 0.077342
+          Number of Observations: 15
+
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : male
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.4862923
+                                             1           15      0.4309845
+                                             -----------------------------
+
+                                             Analysis Variable : arthrtis
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.4166187
+                                             1           15      0.4229431
+                                             -----------------------------
+
+                                             Analysis Variable : contsteroids
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0343199
+                                             1           15      0.1172684
+                                             -----------------------------
+
+                                             Analysis Variable : contanticoag
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.1334684
+                                             1           15      0.1036902
+                                             -----------------------------
+
+                                             Analysis Variable : contaspirin
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.1782293
+                                             1           15      0.2272470
+                                             -----------------------------
+
+                                             Analysis Variable : tobacco_imp
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.2199456
+                                             1           15      0.3108907
+                                             -----------------------------
+
+                                             Analysis Variable : raceblkoth
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.1971591
+                                             1           15      0.0000000
+                                             -----------------------------
+
+                                                Analysis Variable : age
+
+                                                          N
+                                             newcox2    Obs            Mean
+                                             ------------------------------
+                                             0           25      64.5636534
+                                             1           15      64.4781213
+                                             ------------------------------
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : male
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.2820160
+                                             1           15      0.4000000
+                                             -----------------------------
+
+                                             Analysis Variable : arthrtis
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.3746140
+                                             1           15      0.4666667
+                                             -----------------------------
+
+                                             Analysis Variable : contsteroids
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0241155
+                                             1           15      0.2000000
+                                             -----------------------------
+
+                                             Analysis Variable : contanticoag
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0858043
+                                             1           15      0.1333333
+                                             -----------------------------
+
+                                             Analysis Variable : contaspirin
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.3546987
+                                             1           15      0.2666667
+                                             -----------------------------
+
+                                             Analysis Variable : tobacco_imp
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.2557780
+                                             1           15      0.4000000
+                                             -----------------------------
+
+                                             Analysis Variable : raceblkoth
+
+                                                          N
+                                             newcox2    Obs           Mean
+                                             -----------------------------
+                                             0           25      0.0483351
+                                             1           15      0.0000000
+                                             -----------------------------
+
+                                                Analysis Variable : age
+
+                                                          N
+                                             newcox2    Obs            Mean
+                                             ------------------------------
+                                             0           25      63.0611530
+                                             1           15      62.6000000
+                                             ------------------------------
+
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable            pud
+Distribution            binomial
+Link Function           identity
+Number of Observations        40
+
+                        Analysis Of GEE Parameter Estimates                        
+
+Parameter  Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+---------  --------  --------------  ------------  ------------  --------  --------
+Intercept    0.0000          0.0000       -0.0000        0.0000    0.2140    0.8306
+NEWCOX2      0.0667          0.0644       -0.0596        0.1929    1.0351    0.3006
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        38    7.3479    0.1934
+Scaled Deviance                 38    7.3479    0.1934
+Pearson Chi-Square              38   15.0000    0.3947
+Scaled Pearson X2               38   15.0000    0.3947
+Log Likelihood                       -3.6740          
+Full Log Likelihood                  -3.6740          
+AIC (smaller is better)              11.3479          
+AICC (smaller is better)             11.6722          
+BIC (smaller is better)              14.7257          
+
+    GEE Model Information    
+
+Item                    Value
+-------------------  --------
+Subject Effect        PATCODE
+Working Correlation       ind
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable            pud
+Distribution            binomial
+Link Function           identity
+Number of Observations        40
+
+                        Analysis Of GEE Parameter Estimates                        
+
+Parameter  Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+---------  --------  --------------  ------------  ------------  --------  --------
+Intercept    0.0000          0.0000       -0.0000        0.0000    0.2140    0.8306
+NEWCOX2      0.0667          0.0644       -0.0596        0.1929    1.0351    0.3006
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        38    7.3479    0.1934
+Scaled Deviance                 38    7.3479    0.1934
+Pearson Chi-Square              38   15.0000    0.3947
+Scaled Pearson X2               38   15.0000    0.3947
+Log Likelihood                       -3.6740          
+Full Log Likelihood                  -3.6740          
+AIC (smaller is better)              11.3479          
+AICC (smaller is better)             11.6722          
+BIC (smaller is better)              14.7257          
+
+    GEE Model Information    
+
+Item                    Value
+-------------------  --------
+Subject Effect        PATCODE
+Working Correlation       ind

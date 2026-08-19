@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ns0
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote ns0 (40 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ns
+
+
+NOTE: Read 40 rows from ns0.
+NOTE: Wrote ns (40 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC LOGISTIC data=ns
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset ps_data written with 40 observations.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA ps_data
+
+
+NOTE: Read 40 rows from ps_data.
+NOTE: Wrote ps_data (40 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC KDE data=ps_data
+
+NOTE: DATA ps_data
+
+
+NOTE: Read 40 rows from ps_data.
+NOTE: Wrote ps_data (40 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC GENMOD data=ps_data
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: PUD
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: IDENTITY
+NOTE: Number of Observations: 40
+NOTE:   Model fitted successfully with 40 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: PROC GENMOD data=ps_data
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: PUD
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: IDENTITY
+NOTE: Number of Observations: 40
+NOTE:   Model fitted successfully with 40 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.

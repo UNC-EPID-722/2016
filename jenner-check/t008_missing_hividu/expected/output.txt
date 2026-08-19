@@ -1,0 +1,172 @@
+    The PHREG Procedure     
+     Model Information      
+
+Data Set            WORK.A  
+Dependent Variable  t       
+Censoring Variable  delta   
+Censoring Value(s)  0       
+Ties Handling       EFRON   
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      40        15        25             62.50
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               92.302           89.590
+AIC                    92.302           97.590
+SBC                    92.302          100.422
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      2.7115         4      0.6072
+Wald                  2.4446         4      0.6546
+Score                 2.5634         4      0.6333
+
+                                   Analysis of Maximum Likelihood Estimates                                    
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+idu               1   0.14595         0.56298      0.0672      0.7954         1.157         0.384         3.488
+white             1   0.85959         0.57779      2.2133      0.1368         2.362         0.761         7.330
+age               1  -0.01663         0.02655      0.3924      0.5311         0.984         0.934         1.036
+cd4               1  -0.00017         0.00107      0.0254      0.8735         1.000         0.998         1.002
+
+Time from 12/6/95 to AIDS or death in WIHS                                     1
+
+                              The MEANS Procedure
+
+ Variable        N   N Miss            Mean               Sum        Minimum         Maximum
+ -------------------------------------------------------------------------------------------
+ delta          28       12       0.4285714        12.0000000      0.0000000       1.0000000
+ t              40        0       5.2689500       210.7580000      0.4550000       9.8800000
+ drop           40        0       0.0750000         3.0000000      0.0000000       1.0000000
+ idu            34        6       0.5882353        20.0000000      0.0000000       1.0000000
+ white          40        0       0.4750000        19.0000000      0.0000000       1.0000000
+ age            40        0      39.0000000      1560.0000000     22.0000000      55.0000000
+ cd4            40        0     417.8500000     16714.0000000     52.0000000     890.0000000
+
+ complete       40        0       0.5750000        23.0000000      0.0000000       1.0000000
+ -------------------------------------------------------------------------------------------
+
+Time from 12/6/95 to AIDS or death in WIHS                                     2
+
+                               The FREQ Procedure
+
+                                     Cumulative    Cumulative
+pattern    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                 23     57.50           23        57.50
+2                  5     12.50           28        70.00
+3                 11     27.50           39        97.50
+4                  1      2.50           40       100.00
+Time from 12/6/95 to AIDS or death in WIHS                                     2
+
+    The PHREG Procedure     
+     Model Information      
+
+Data Set            WORK.B  
+Dependent Variable  t       
+Censoring Variable  delta   
+Censoring Value(s)  0       
+Ties Handling       EFRON   
+
+Number of Observations Read        23
+Number of Observations Used        23
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      23         7        16             69.57
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               36.640           35.534
+AIC                    36.640           43.534
+SBC                    36.640           43.317
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      1.1061         4      0.8933
+Wald                  1.0373         4      0.9041
+Score                 1.0721         4      0.8987
+
+                                   Analysis of Maximum Likelihood Estimates                                    
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+idu               1   0.49456         1.03771      0.2271      0.6337         1.640         0.215        12.534
+white             1   0.86045         0.91107      0.8920      0.3449         2.364         0.396        14.099
+
+age               1  -0.01243         0.04066      0.0934      0.7599         0.988         0.912         1.070
+cd4               1   0.00044         0.00144      0.0936      0.7596         1.000         0.998         1.003
+
+Time from 12/6/95 to AIDS or death in WIHS                                     3
+
+
+                The MI Procedure - Multiple Imputation
+
+  Method                     MCMC
+  Number of Imputations      10
+
+                Missing Data Patterns
+
+
+  Number of observations with missing values: 17
+  Number of complete observations: 23
+
+             Missing Data Pattern
+
+  Variable     N Miss   Pct Miss
+  ---------  --------  ---------
+  white             0       0.0%
+  age               0       0.0%
+  cd4               0       0.0%
+  delta            12      30.0%
+  idu               6      15.0%
+
+Time from 12/6/95 to AIDS or death in WIHS                                     3
+
+
+                            The MIANALYZE Procedure
+
+                     Multiple Imputation Parameter Estimates
+
+Parameter                Estimate    Std Error 95% CI Lower 95% CI Upper         DF    t Value   Pr > |t|
+-------------------- ------------ ------------ ------------ ------------ ---------- ---------- ----------
+IDU                      0.058517     0.652246    -1.219863     1.336896      Infty       0.09     0.9285
+WHITE                   -0.215873     0.694534    -1.577137     1.145391      Infty      -0.31     0.7559
+AGE                     -0.021854     0.035211    -0.090867     0.047159      Infty      -0.62     0.5348
+CD4                     -0.001264     0.001341    -0.003893     0.001365      Infty      -0.94     0.3461
+
+                     Multiple Imputation Variance Information
+
+Parameter                 Between       Within        Total         DF Rel Increase Frac Missing    Rel Effic
+-------------------- ------------ ------------ ------------ ---------- ------------ ------------ ------------
+IDU                      0.000000     0.425424     0.425424      Infty     0.000000     0.000000     1.000000
+WHITE                    0.000000     0.482378     0.482378      Infty     0.000000     0.000000     1.000000
+AGE                      0.000000     0.001240     0.001240      Infty     0.000000     0.000000     1.000000
+CD4                      0.000000     0.000002     0.000002      Infty     0.000000     0.000000     1.000000
+

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:15:00Z",
+  "_captured_run_id": "r_ce1de6008a1d45f2bad202cae22cc4e4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote b (40 rows, 23 columns).",
+    "NOTE: PROC MI completed.",
+    "NOTE: PROC PHREG OUTEST dataset 'd' written with 8 observations.",
+    "NOTE: PROC MIANALYZE Combining multiple imputation results"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_read_format_label",
+  "source_file": "recitation/sas-read-url.sas",
+  "source_blob_sha": "d695cd188f9fbf02115e7c709081217692263c3a",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Class-data ingestion + PROC FORMAT/LABEL walkthrough for the NAMCS-derived new-statin-user cohort. Original reads a CSV via FILENAME url from http://epid722.web.unc.edu (course server retired, URL now dead); replaced with 10 rows of fabricated mock data in the same 16-column layout. PROC FORMAT/LABEL/FORMAT-assignment logic unchanged; added a closing PROC PRINT/FREQ so the bundle has visible, checkable output (the original ends at data prep with no printed step)."
+}

@@ -1,0 +1,92 @@
+                               The FREQ Procedure
+
+                                   Cumulative    Cumulative
+bleed    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+0               28     70.00           28        70.00
+1               12     30.00           40       100.00
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         pbleed
+Distribution              normal
+Link Function           identity
+Number of Observations        80
+
+       Analysis of Maximum Likelihood Parameter Estimates       
+
+Parameter        DF  Estimate  Std Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  ---------  ----------  ----------
+Intercept         1    0.2559     0.0260     97.1772      <.0001
+X                 1   -0.0456     0.0367      1.5448      0.2139
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        78    2.1023    0.0270
+Scaled Deviance                 78   78.0000    1.0000
+Pearson Chi-Square              78    2.1023    0.0270
+Scaled Pearson X2               78   78.0000    1.0000
+Log Likelihood                       32.0449          
+Full Log Likelihood                  32.0449          
+AIC (smaller is better)             -58.0899          
+AICC (smaller is better)            -57.7741          
+BIC (smaller is better)             -50.9438          
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         pbleed
+Distribution              normal
+Link Function                log
+Number of Observations        80
+
+       Analysis of Maximum Likelihood Parameter Estimates       
+
+Parameter        DF  Estimate  Std Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  ---------  ----------  ----------
+Intercept         1   -1.3630     0.1014    180.5334      <.0001
+X                 1   -0.1964     0.1598      1.5107      0.2190
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+
+Deviance                        78    2.1023    0.0270
+Scaled Deviance                 78   77.9968    1.0000
+Pearson Chi-Square              78    2.1023    0.0270
+Scaled Pearson X2               78   77.9968    1.0000
+Log Likelihood                       32.0449          
+Full Log Likelihood                  32.0449          
+AIC (smaller is better)             -58.0899          
+AICC (smaller is better)            -57.7741          
+BIC (smaller is better)             -50.9438          
+
+                  Contrast Estimate Results                   
+
+Label              Estimate  Std Error  Chi-Square  Pr > ChiSq
+-----------------  --------  ---------  ----------  ----------
+causal risk ratio   -0.1964     0.1598      1.5107      0.2190
+                              The MEANS Procedure
+
+                           Analysis Variable : pbleed
+
+                              N
+        X                   Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        0                    40             40      0.2558887      0.1739576      0.0202330      0.7068222
+        1                    40             40      0.2102614      0.1537647      0.0150680      0.6410674
+        --------------------------------------------------------------------------------------------------
+
+
+  Obs  _NAME_       overall      pbleed0       pbleed1             RD            RR
+-----  ------  ------------  -----------  ------------  -------------  ------------
+    1  pbleed  0.2330750234  0.255888694  0.2102613529  -0.0456273411  0.8216906717
+

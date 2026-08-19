@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:10:00Z",
+  "_captured_run_id": "r_d1367e21684748a086b03d97a44c52dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC LOGISTIC data=a",
+    "NOTE: PROC NLMIXED completed.",
+    "NOTE: Wrote a2 (40 rows, 12 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

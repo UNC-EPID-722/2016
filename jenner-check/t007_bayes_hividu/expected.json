@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T04:35:00Z",
+  "_captured_run_id": "r_8d5e8b77cbb54acdaaee3e00f296ef02",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote priorb1 (4 rows, 9 columns).",
+    "NOTE: Wrote both (44 rows, 16 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

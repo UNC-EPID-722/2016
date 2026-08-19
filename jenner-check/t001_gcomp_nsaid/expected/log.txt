@@ -1,0 +1,94 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 60.
+NOTE: Option LINESIZE changed to 80.
+NOTE: Option COMPRESS changed to YES.
+NOTE: DATA ns
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote ns (40 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ns
+
+
+NOTE: Read 40 rows from ns.
+NOTE: Wrote ns (40 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA ns1
+
+
+NOTE: Read 40 rows from ns.
+NOTE: Wrote ns1 (40 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ns0
+
+
+NOTE: Read 40 rows from ns.
+NOTE: Wrote ns0 (40 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nsf
+
+
+NOTE: Read 40 rows from ns1.
+NOTE: Read 40 rows from ns0.
+NOTE: Wrote nsf (80 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=nsf
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: PBLEED
+NOTE: Distribution: NORMAL
+NOTE: Link Function: IDENTITY
+NOTE: Number of Observations: 80
+NOTE:   Model fitted successfully with 80 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: PROC GENMOD data=nsf
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: PBLEED
+NOTE: Distribution: NORMAL
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 80
+NOTE:   Model fitted successfully with 80 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: PROC MEANS
+NOTE: Output dataset a has 3 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC TRANSPOSE data=a
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_78d851e69e764843986f26f4b4b40ed0/work/4c0e6cdd-a174-43a5-a995-5cd59123f7cf/a1.avro.
+NOTE: DATA a2
+
+
+NOTE: Read 1 rows from a1.
+NOTE: Wrote a2 (1 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=a2
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables

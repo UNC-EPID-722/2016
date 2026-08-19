@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T04:10:00Z",
+  "_captured_run_id": "r_78d851e69e764843986f26f4b4b40ed0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote nsf (80 rows, 14 columns).",
+    "NOTE: Number of Observations: 80",
+    "NOTE: PROC GENMOD ODS Graphics generated.",
+    "NOTE: PROC TRANSPOSE data=a"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

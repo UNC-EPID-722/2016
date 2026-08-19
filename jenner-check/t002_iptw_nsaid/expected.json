@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T04:15:00Z",
+  "_captured_run_id": "r_12ffc89452424d7e9cfafa620528fe02",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ns (40 rows, 14 columns).",
+    "NOTE: PROC LOGISTIC data=ns",
+    "NOTE: PROC KDE data=ps_data",
+    "NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

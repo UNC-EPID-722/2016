@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_bayes_hividu",
+  "source_file": "lectures/L07-bayes/program4.19jan16.sas",
+  "source_blob_sha": "9dae0899978271950f454026dd99f5e24c1d9b07",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Bayesian data-augmentation walkthrough (PROC FREQ, PROC GENMOD MLE, then prior + posterior fit via the classic data-augmentation trick with FREQ weighting and an offset). Original reads hividu15dec15.dat from a hardcoded local path; replaced with the same 40-row fabricated mock cohort used in t003/t004. The trailing PROC GENMOD BAYES/MCMC section is not included: Jenner accepts it without error but silently runs it as a plain MLE fit with no BAYES output (ods select postsummaries/tadpanel produce nothing) -- an unsupported-feature gap, not something to pin as a passing bundle."
+}

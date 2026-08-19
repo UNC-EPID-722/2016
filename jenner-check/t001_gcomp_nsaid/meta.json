@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gcomp_nsaid",
+  "source_file": "lectures/L03-gcomp/g-comp.sas",
+  "source_blob_sha": "2e764245eaf5eb0ff356aa01fbaf99b2f165ab3e",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "G-computation walkthrough (causal RD/RR via two-copy prediction + PROC GENMOD/MEANS/TRANSPOSE). Original reads a.nsaid008 from a hardcoded local libname; replaced with 40 rows of fabricated mock data matching the NAMCS NSAID cohort schema (contanticoag, tobacco_imp, contsteroids, contaspirin, arthrtis, age, male, raceblkoth, newcox2). Script logic and PROC options unchanged. Identical to recitation/g-comp.sas (byte-for-byte)."
+}
