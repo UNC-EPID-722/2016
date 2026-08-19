@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_mle_hividu",
+  "source_file": "lectures/L06-mle/program3.19jan16.sas",
+  "source_blob_sha": "20d0270d32db98d41e188de1b52f15d4a844baf6",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Maximum-likelihood walkthrough (PROC FREQ, PROC LOGISTIC, PROC GENMOD, PROC NLMIXED, plus penalized-likelihood NLMIXED with Laplace and near-dogmatic priors). Original reads hividu15dec15.dat from a hardcoded local path; replaced with the same 40-row fabricated mock cohort used in t004/t007/t008; records=1164 adapted to 40 to match. The middle 'profile ML' section (a `by b1;` GENMOD + `ods output modelfit=` + SGPLOT/EXPAND derivative chain) is not included -- it depends on a separately-filed Jenner engine bug (PROC GENMOD ODS OUTPUT drops the BY variable under BY processing), not a limitation of this bundle's data."
+}

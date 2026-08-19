@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sample_intro",
+  "source_file": "recitation/sample-intro.sas",
+  "source_blob_sha": "57acd1d65ccda3e6fc85b9561d870badb5e4be4d",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Full walkthrough of the EPID 700 R-intro teaching snippets (PROC IMPORT/PRINT/CONTENTS/FREQ, WHERE/FORMAT/IF-THEN recoding, PROC GENMOD binomial + poisson/GEE). Original reads example.exdat via PROC IMPORT from a hardcoded local .dbf file; replaced with 10 rows of fabricated mock data matching the var1/var2/var3/var4 shape used throughout the script. Every @knitr section from the original runs unmodified except section3's WHERE threshold, adapted from >=10 to >=1 since var1 is a binary GENMOD response elsewhere in the same script."
+}

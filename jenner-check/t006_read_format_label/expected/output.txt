@@ -1,0 +1,45 @@
+
+  Obs  Patient code  Patient age, in years        Gender  New statin user  New user, stratifying potency                         Outcome status  Observed time, in years
+-----  ------------  ---------------------  ------------  ---------------  -----------------------------  -------------------------------------  -----------------------
+    1         20001                     61          Male         new user             low potency statin  Administratively censored at 10 years                    4.821
+    2         20002                     54  Female/other         new user            high potency statin                Hospitalization for CVD                    2.113
+    3         20003                     47          Male   not a new user                 not a new user  Administratively censored at 10 years                    6.302
+    4         20004                     70  Female/other         new user             low potency statin                    All-cause mortality                    1.045
+    5         20005                     58          Male   not a new user                 not a new user  Administratively censored at 10 years                     5.59
+    6         20006                     63  Female/other         new user            high potency statin                Hospitalization for CVD                    3.207
+    7         20007                     44          Male         new user             low potency statin  Administratively censored at 10 years                    7.114
+    8         20008                     66  Female/other   not a new user                 not a new user                      Loss to follow-up                    0.812
+    9         20009                     52          Male         new user             low potency statin  Administratively censored at 10 years                    4.478
+   10         20010                     59  Female/other         new user            high potency statin                Hospitalization for CVD                    2.965
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+Outcome status                           Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------------
+Administratively censored at 10 years            5     50.00            5        50.00
+Hospitalization for CVD                          3     30.00            8        80.00
+All-cause mortality                              1     10.00            9        90.00
+Loss to follow-up                                1     10.00           10       100.00
+
+Table of New statin user by New user, stratifying potency
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+New statin user |     not a new user | low potency statin |high potency statin |               Total
+----------------+--------------------+--------------------+--------------------+--------------------
+not a new user  |                  3 |                  0 |                  0 |                   3
+                |              30.00 |               0.00 |               0.00 |               30.00
+                |             100.00 |               0.00 |               0.00 |              100.00
+                |             100.00 |               0.00 |               0.00 |               30.00
+----------------+--------------------+--------------------+--------------------+--------------------
+new user        |                  0 |                  4 |                  3 |                   7
+                |               0.00 |              40.00 |              30.00 |               70.00
+                |               0.00 |              57.14 |              42.86 |              100.00
+                |               0.00 |             100.00 |             100.00 |               70.00
+----------------+--------------------+--------------------+--------------------+--------------------
+Total           |                  3 |                  4 |                  3 |                  10
+

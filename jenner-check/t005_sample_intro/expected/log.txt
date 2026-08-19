@@ -1,0 +1,96 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library EXAMPLE uses 1 concatenated paths.
+NOTE: DATA example.exdat
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote example.exdat (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=example.exdat
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC CONTENTS data=example.exdat
+
+NOTE: PROC CONTENTS completed: 10 observations, 4 variables
+NOTE: DATA exdata1
+
+
+NOTE: Read 10 rows from example.exdat.
+NOTE: Wrote exdata1 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA exdata1
+
+
+NOTE: Read 5 rows from example.exdat.
+NOTE: Wrote exdata1 (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA exdata1
+
+
+NOTE: Read 10 rows from example.exdat.
+NOTE: Wrote exdata1 (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA exdat2
+
+
+NOTE: Read 10 rows from exdata1.
+NOTE: Wrote exdat2 (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA exdat2
+
+
+NOTE: Read 10 rows from exdata1.
+NOTE: Wrote exdat2 (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=example.exdat
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: VAR1
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: LOGIT
+NOTE: Number of Observations: 10
+NOTE:   Model fitted successfully with 10 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: DATA example.exdat
+
+
+NOTE: Read 10 rows from example.exdat.
+NOTE: Wrote example.exdat (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=example.exdat
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: VAR1
+NOTE: Distribution: POISSON
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 10
+NOTE:   Model fitted successfully with 10 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.

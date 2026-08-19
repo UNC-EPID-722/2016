@@ -1,0 +1,219 @@
+Injection drug use by AIDS or death                                            1
+
+                               The FREQ Procedure
+
+Table of idu by delta
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+idu |         0 |         1 |      Total
+----+-----------+-----------+-----------
+0   |         8 |         8 |         16
+    |     20.00 |     20.00 |      40.00
+    |     50.00 |     50.00 |     100.00
+    |     32.00 |     53.33 |      40.00
+----+-----------+-----------+-----------
+1   |        17 |         7 |         24
+    |     42.50 |     17.50 |      60.00
+    |     70.83 |     29.17 |     100.00
+    |     68.00 |     46.67 |      60.00
+----+-----------+-----------+-----------
+Total |        25 |        15 |         40
+
+ML by logistic procedure                                                       1
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.A          
+Response Variable          delta           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                54.925                    55.155
+SC                 56.614                    58.533
+-2 Log L           52.925                    51.155
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -0.0000          0.5000           0.0000      1.0000
+idu               1   -0.8873          0.6721           1.7431      0.1868
+
+ML by logistic procedure                                                       1
+
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable          delta
+
+Distribution            binomial
+Link Function              logit
+Number of Observations        40
+
+       Analysis of Maximum Likelihood Parameter Estimates       
+
+Parameter        DF  Estimate  Std Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  ---------  ----------  ----------
+Intercept         1    0.0000     0.5000      0.0000      1.0000
+idu               1   -0.8873     0.6721      1.7431      0.1868
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        38   51.1553    1.3462
+Scaled Deviance                 38   51.1553    1.3462
+Pearson Chi-Square              38   40.0000    1.0526
+Scaled Pearson X2               38   40.0000    1.0526
+Log Likelihood                      -25.5776          
+Full Log Likelihood                 -25.5776          
+AIC (smaller is better)              55.1553          
+AICC (smaller is better)             55.4796          
+BIC (smaller is better)              58.5331          
+ML by logistic procedure                                                       2
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+                           Specifications
+
+    Dependent Variable             delta
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         Nelder-Mead Simplex with Quasi-Newton (L-BFGS-B) Refinement
+    Integration Method             None
+
+                             Dimensions
+
+    Observations Used                        40
+    Subjects                                 1
+    Max Obs Per Subject                      40
+    Parameters                               2
+    Quadrature Points                        0
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                                51.2
+    AIC (smaller is better)                          55.2
+    AICC (smaller is better)                         55.5
+    BIC (smaller is better)                          58.5
+
+                       Parameter Estimates
+
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  b0                -0.0000       0.5000        1    -0.00       1.0000         0.05
+  b1                -0.8873       0.6721        1    -1.32       0.4127         0.05
+
+    Optimization terminated successfully.
+
+ML by logistic procedure                                                       3
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+                           Specifications
+
+    Dependent Variable             delta
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         Nelder-Mead Simplex with Quasi-Newton (L-BFGS-B) Refinement
+    Integration Method             None
+
+                             Dimensions
+
+    Observations Used                        40
+    Subjects                                 1
+    Max Obs Per Subject                      40
+    Parameters                               2
+    Quadrature Points                        0
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                                51.2
+    AIC (smaller is better)                          55.2
+    AICC (smaller is better)                         55.6
+    BIC (smaller is better)                          58.6
+
+                       Parameter Estimates
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  b0                -0.0263       0.4926        1    -0.05       0.9661         0.05
+  b1                -0.8400       0.6527        1    -1.29       0.4205         0.05
+
+    Optimization terminated successfully.
+
+ML by logistic procedure                                                       3
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+
+                           Specifications
+
+    Dependent Variable             delta
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         Nelder-Mead Simplex with Quasi-Newton (L-BFGS-B) Refinement
+    Integration Method             None
+
+                             Dimensions
+
+    Observations Used                        40
+    Subjects                                 1
+    Max Obs Per Subject                      40
+    Parameters                               2
+    Quadrature Points                        0
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                                52.9
+    AIC (smaller is better)                          56.9
+    AICC (smaller is better)                         57.2
+    BIC (smaller is better)                          60.3
+
+                       Parameter Estimates
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  b0                -0.5107       0.3267        1    -1.56       0.3623         0.05
+  b1                -0.0002       0.0100        1    -0.02       0.9873         0.05
+
+    CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+

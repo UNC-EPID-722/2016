@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_missing_hividu",
+  "source_file": "lectures/L12-missing/program9.1feb16.sas",
+  "source_blob_sha": "24cbc8b66190e4381a87a221a5a1f68490dec37a",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Missing-data walkthrough: full-data adjusted Cox model, a MAR missingness simulation, the complete-case Cox model, then multiple imputation (PROC MI MCMC + by-imputation PROC PHREG + PROC MIANALYZE). Original reads hividu15dec15.dat from a hardcoded local path; replaced with the same 40-row fabricated mock cohort used in t003/t004/t007. PROC MI's NIMPUTE reduced from 100 to 10 to stay inside Jenner's per-request execution budget. The trailing PROC NLMIXED section (a 14-parameter nonmonotonic-missingness likelihood with tight qtol/gtol) is not included -- too heavy an optimization for a single hosted-API request; the missingness-simulation and multiple-imputation portion above is the bundle's focus."
+}

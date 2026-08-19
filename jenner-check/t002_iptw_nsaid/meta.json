@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_iptw_nsaid",
+  "source_file": "lectures/L04-iptw/iptw_example.sas",
+  "source_blob_sha": "5d38550ca3daf309b9271e3d452f6e1f970677f8",
+  "source_commit": "d3896b7527e5a481ca967d4f7ab355ad1a6aa834",
+  "notes": "Propensity score + IPTW/SMR weighting walkthrough (PROC LOGISTIC, PROC KDE, weighted PROC MEANS, PROC GENMOD with REPEATED SUBJECT + weight). Original reads a.nsaid008 from a hardcoded local libname; replaced with the same 40-row fabricated NAMCS NSAID mock cohort used in t001, plus a fabricated binary pud outcome. Script logic and PROC options unchanged."
+}

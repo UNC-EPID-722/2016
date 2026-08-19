@@ -1,0 +1,80 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option PAGESIZE changed to 60.
+NOTE: Option LINESIZE changed to 80.
+NOTE: DATA a
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote a (40 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC GENMOD data=a
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: DELTA
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: LOGIT
+NOTE: Number of Observations: 40
+NOTE:   Model fitted successfully with 40 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: DATA priorb1
+
+
+NOTE: Wrote priorb1 (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=priorb1
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: DELTA
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: LOGIT
+NOTE: Number of Observations: 4
+NOTE:   Model fitted successfully with 4 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: DATA a
+
+
+NOTE: Read 40 rows from a.
+NOTE: Wrote a (40 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA both
+
+
+NOTE: Read 40 rows from a.
+NOTE: Read 4 rows from priorb1.
+NOTE: Wrote both (44 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=both
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: DELTA
+NOTE: Distribution: BINOMIAL
+NOTE: Link Function: LOGIT
+NOTE: Number of Observations: 44
+NOTE:   Model fitted successfully with 44 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.

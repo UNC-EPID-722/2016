@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T04:25:00Z",
+  "_captured_run_id": "r_ee21bcaec72e436ab8ef9a4a84397155",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote example.exdat (10 rows, 4 columns).",
+    "NOTE: Response Variable: VAR1",
+    "NOTE: Distribution: POISSON",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

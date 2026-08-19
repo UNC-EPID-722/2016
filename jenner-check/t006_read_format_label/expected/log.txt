@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.DAT1
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote WORK.DAT1 (10 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT newuser defined (2 ranges).
+NOTE: FORMAT newusercat defined (3 ranges).
+NOTE: FORMAT delta defined (4 ranges).
+NOTE: FORMAT diabetes defined (2 ranges).
+NOTE: FORMAT htn defined (2 ranges).
+NOTE: FORMAT hyplipid defined (2 ranges).
+NOTE: FORMAT white defined (2 ranges).
+NOTE: FORMAT male defined (2 ranges).
+NOTE: FORMAT obese defined (2 ranges).
+NOTE: FORMAT smoke defined (2 ranges).
+NOTE: DATA dat1
+
+
+NOTE: Read 10 rows from dat1.
+NOTE: Wrote dat1 (10 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dat1
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
